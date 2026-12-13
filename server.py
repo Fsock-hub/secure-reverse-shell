@@ -65,7 +65,6 @@ print('''
    | [Version 2.0] |                                                                                     
 ''')
 time.sleep(1)
-print(r'[*] Up to-date github link: https://github.com')
 stop_loading = False
 
 def show_dots():
