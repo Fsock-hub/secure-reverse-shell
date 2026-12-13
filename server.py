@@ -62,7 +62,7 @@ print('''
 |    d8 8.dP' 8    8b d8 8P   8.dP'    8wwK' 8.dP'  YbdP  8.dP' 8P   `Lb. 8.dP' wwww     d8 8P Y8 8.dP' 8 8  |
 |`Y88P' `Y88P `Y8P `Y8P8 8    `Y88P    8  Yb `Y88P   YP   `Y88P 8    Y88P `Y88P      `Y88P' 8   8 `Y88P 8 8  |
 |____________________________________________________________________________________________________________|
-   | [Version 1.0] |                                                                                     
+   | [Version 2.0] |                                                                                     
 ''')
 time.sleep(1)
 print(r'[*] Up to-date github link: https://github.com')
